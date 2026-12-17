@@ -2,7 +2,6 @@
 ### - 🧑‍💻 Arquiteto de soluções Apps&IA na Brasoftware (atual)
 ### - 👨‍🎓 ADS Fatec Guarulhos 08/2020 - 05/2023 (trancada)
 ### - 👨‍🎓 ADS Anhanguera Educacional (Formado)
-### - 👨‍🎓 Estudante de IA e Desenvolvimento de aplicações na Alura
 ### - 📫 Emails para contato: pottergryff8@gmail.com
 ##
 
