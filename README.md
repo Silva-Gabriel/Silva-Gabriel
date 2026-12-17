@@ -1,5 +1,5 @@
 ### - 🧑‍💻 Estagiário e analista Backend Jr na Avanade (+4 anos de exp)
-### - 🧑‍💻 Analista de serviços Pl na Brasoftware (atual)
+### - 🧑‍💻 Arquiteto de soluções Apps&IA na Brasoftware (atual)
 ### - 👨‍🎓 ADS Fatec Guarulhos 08/2020 - 05/2023 (trancada)
 ### - 👨‍🎓 ADS Anhanguera Educacional (Formado)
 ### - 👨‍🎓 Estudante de IA e Desenvolvimento de aplicações na Alura
